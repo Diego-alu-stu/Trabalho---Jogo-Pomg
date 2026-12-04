@@ -24,6 +24,20 @@ void init_screen(int x, int y) {
 }
 
 
+void atualizar_raquete_esquerda(int *r1_x, int tam_raquete, int linhas) {
+    int tecla = wgetch(my_screen);
+
+    if (tecla == 'w' || tecla == 'W') {
+        if (*r1_x > 1) {
+            (*r1_x)--;
+        }
+    } else if (tecla == 'a' || tecla == 'A') {
+        if (*r1_x + tam_raquete - 1 < linhas - 2) {
+            (*r1_x)++;
+        }
+    }
+}
+
 /**
  * End screen created by ini_screen function.
  * 
