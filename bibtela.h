@@ -12,9 +12,12 @@
 #include <string.h>
 #include <wchar.h>
 
+extern WINDOW *my_screen;
+
 /*
 * Function prototypes
 */
+void atualizar_raquete_esquerda(int *r1_x, int tam_raquete, int linhas);
 void init_screen(int x, int y);
 void end_screen(void);
 void clear_screen(void);
