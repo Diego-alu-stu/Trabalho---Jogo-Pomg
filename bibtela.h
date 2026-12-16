@@ -17,7 +17,9 @@ extern WINDOW *my_screen;
 /*
 * Function prototypes
 */
+void refresh_screen(void);
 void atualizar_raquete_esquerda(int *r1_x, int tam_raquete, int linhas);
+void atualizar_raquete_direita(int *r2_x, int tam_raquete, int linhas);
 void init_screen(int x, int y);
 void end_screen(void);
 void clear_screen(void);
